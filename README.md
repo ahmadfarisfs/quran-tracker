@@ -21,6 +21,11 @@ A lightweight, installable Progressive Web App (PWA) to help you complete (*khat
 - Read at any time: the prayer milestones are guidance, not required reading windows
 - If you stop between milestones, save the exact **Surah and Ayah** as your bookmark
 
+### Daily Check-in
+- Tap **I recited today** on the Today tab to record the day, without changing your bookmark
+- See your current streak and the last 7 days at a glance
+- Saving reading progress checks you in automatically
+
 ### Progress Tracking
 - **Progress bars and stats** showing pages read, pages left, days left, and exact current position
 - **Recent bar chart** comparing recorded daily reading against the target active when it was saved

@@ -9,6 +9,7 @@
   import { fetchPrayerTimes } from '../lib/prayerTimes.js';
   import { todayKey, daysBetween, startOfLocalDay, fmtDate, currentPrayerIdx, fmtPT } from '../lib/utils.js';
   import Icon from './Icon.svelte';
+  import CheckIn from './CheckIn.svelte';
 
   const dispatch = createEventDispatcher();
   const PRAYER_KEYS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
@@ -186,6 +187,8 @@
       <span><strong>About {behindPages} pages behind plan.</strong> Any progress update recalculates the remaining pace.</span>
     </div>
   {/if}
+
+  <CheckIn />
 
   <section class="current-reading-card" aria-labelledby="current-reading-title">
     <div class="cr-label" id="current-reading-title"><Icon name="book" size={15}/> Current position</div>
