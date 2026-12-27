@@ -748,6 +748,16 @@
       font-weight: 600;
       text-align: center;
     }
+    .check-in-streak { flex: 0 0 auto; text-align: center; color: var(--text-muted); font-size: 0.68rem; }
+    .check-in-streak strong { display: block; color: var(--green); font-size: 1.45rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+    .check-in-week { display: grid; grid-template-columns: repeat(7, 1fr); margin: 14px 0; list-style: none; }
+    .check-in-week li { display: grid; justify-items: center; gap: 5px; color: var(--text-muted); font-size: 0.7rem; }
+    .check-in-week li.today { color: var(--green); font-weight: 700; }
+    .check-in-dot { display: grid; place-items: center; width: 30px; height: 30px; border: 2px solid var(--green-bg); border-radius: 50%; color: #fff; }
+    .check-in-week .today .check-in-dot { border-color: var(--green); }
+    .check-in-week .done .check-in-dot { background: var(--green); border-color: var(--green); }
+    .check-in-button { width: 100%; min-height: 44px; }
+
     .progress-track {
       height: 10px;
       overflow: hidden;
